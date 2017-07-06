@@ -15,7 +15,7 @@ Más información se encuentra disponible en la [web](http://www.stp.gov.py/v1/i
     * Declaración de costos de avances
     * Declaración de evidencia de avances
 
-Más información se encuentra disponible [aquí](https://nube.stp.gov.py/index.php/s/6AOrqkjWVI4Krz2).
+Acceda al videotutorial [aquí](https://nube.stp.gov.py/index.php/s/6AOrqkjWVI4Krz2).
 
 ## Colaborar
 * [Documentación del Sistema](http://www.stp.gov.py/v1/carga-tablero-de-control/)
