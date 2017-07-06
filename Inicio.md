@@ -6,11 +6,11 @@ La Secretaría Técnica de Planificación del Desarrollo Económico y Social ([S
 Más información se encuentra disponible en la [web](http://www.stp.gov.py/v1/instrumentos-spr/) de la STP
 
 ## Funcionalidades Básicas del Sistema
-* Programación de Linea de Acción
-* Programación de Acción
-* Costo de Acción 
-* Programación de cronogramas
-* Declaración de avances
+* [Programación de Linea de Acción](https://www.youtube.com/watch?v=X_1kAwTXuxk)
+* [Programación de Acción](https://www.youtube.com/watch?v=X_1kAwTXuxk)
+* [Costo de Acción](https://www.youtube.com/watch?v=X_1kAwTXuxk)
+* [Programación de cronogramas](https://www.youtube.com/watch?v=X_1kAwTXuxk)
+* [Declaración de avances](https://www.youtube.com/watch?v=X_1kAwTXuxk)
     * Declaración de alcance a destinatarios
     * Declaración de costos de avances
     * Declaración de evidencia de avances
